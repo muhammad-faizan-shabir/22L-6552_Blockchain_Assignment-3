@@ -1,0 +1,26 @@
+C:\Users\Faizan Shabir\Desktop\supply-chain-finalSunday>npm run deploy:amoy
+
+> supply-chain-dapp@1.0.0 deploy:amoy
+> hardhat run scripts/deploy.js --network amoy
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Supply Chain DApp — Muhammad Faizan Shabir
+  Deploying: muhammad_faizan_shabir.sol
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📡 Network      : amoy (chainId: 80002)
+👤 Deployer     : 0x860ea0216cfe1Aa218dc705aA43ee54a96Dfe011
+💰 Balance      : 66.584078938073057958 MATIC
+
+🚀 Deploying muhammad_faizan_shabir contract...
+✅ Contract deployed at: 0x6c84bAf7425c60b226aab82fC8f6ac2A06a235ee
+📁 ABI + deployment info saved to frontend/src/utils/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ✅ Deployment complete!
+  Contract Address: 0x6c84bAf7425c60b226aab82fC8f6ac2A06a235ee
+  Explorer: https://amoy.polygonscan.com/address/0x6c84bAf7425c60b226aab82fC8f6ac2A06a235ee
+
+  ⚠️  IMPORTANT: Copy the contract address above and
+  paste it into frontend/.env as VITE_CONTRACT_ADDRESS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

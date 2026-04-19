@@ -1,0 +1,13 @@
+node_modules/
+.env
+artifacts/
+cache/
+coverage/
+typechain/
+deployment.json
+
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/src/utils/abi.json
+frontend/src/utils/deployment.json
